@@ -37,7 +37,8 @@ body {
   font-family: 'Inter', sans-serif;
   line-height: 1.5;
   color: var(--color-text);
-  background-color: var(--color-bg-light);
+  background:
+    linear-gradient(180deg, #F3F7FA 0%, #EAF2ED 44%, #F8FAF9 100%);
 }
 
 /* ===== Variables ===== */
@@ -45,7 +46,7 @@ body {
   /* Тёмные тона (hero, карточки, нижняя секция) */
   --color-dark: #1a2332;
   --color-dark-section: #212B2F;
-  --color-card-overlay: #1B2828;
+  --color-card-overlay: rgba(27, 40, 40, 0.48);
 
   /* Текст */
   --color-text: #1a2332;
@@ -264,16 +265,21 @@ a:focus-visible {
 /* "Горы зовут" card */
 .intro {
   background-color: var(--color-card-overlay);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: var(--border-radius);
   padding: 32px;
   max-width: 380px;
   flex-shrink: 0;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .intro__icon {
   width: 48px;
   height: 48px;
-  background-color: var(--color-icon-circle);
+  background-color: rgba(163, 193, 137, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -302,16 +308,30 @@ a:focus-visible {
 
 /* ===== About / "Почему выбирают NATUREX" ===== */
 .about {
-  padding: 80px 24px;
-  max-width: var(--container-width);
+  padding: 86px 24px;
+  max-width: none;
   margin: 0 auto;
   text-align: center;
+  background:
+    linear-gradient(180deg, rgba(243, 247, 250, 0.96), rgba(231, 240, 235, 0.92)),
+    url('../images/hero-mountains.jpg');
+  background-size: cover;
+  background-position: center 58%;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.about .section-title {
+  max-width: var(--container-width);
+  margin-right: auto;
+  margin-left: auto;
 }
 
 .about__features {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px;
+  max-width: var(--container-width);
+  margin: 0 auto;
 }
 
 .feature {
@@ -346,12 +366,17 @@ a:focus-visible {
 
 /* ===== Destinations / "Популярные направления" ===== */
 .destinations {
-  background-color: var(--color-dark-section);
+  background:
+    linear-gradient(180deg, rgba(33, 43, 47, 0.9), rgba(20, 29, 31, 0.94)),
+    url('../images/depositphotos_33644141-stock-photo-yokohama-japan.jpg');
+  background-size: cover;
+  background-position: center;
   border-radius: var(--border-radius);
   max-width: calc(var(--container-width) - 48px);
   margin: 0 auto 80px;
   padding: 60px 40px;
   color: var(--color-text-light);
+  box-shadow: 0 26px 80px rgba(26, 35, 50, 0.14);
 }
 
 .destinations .section-title {
