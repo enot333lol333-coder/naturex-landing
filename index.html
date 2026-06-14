@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NATUREX — Путешествия которые вдохновляют</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__container">
+      <a href="#home" class="logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo__icon">
+          <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+        </svg>
+        <span class="logo__text">NATUREX</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-nav" data-nav>
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link nav__link--active">Главная</a></li>
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#destinations" class="nav__link">Направления</a></li>
+          <li><a href="#contacts" class="nav__link">Заявка</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacts" class="btn btn--login">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <h1 class="hero__title">Путешествия которые вдохновляют</h1>
+        <p class="hero__subtitle">Откройте для себя самые красивые места планеты вместе с нами. Приключения, природа и незабываемые впечатления ждут вас.</p>
+        <a href="#destinations" class="btn btn--primary">Исследовать направления</a>
+      </div>
+
+      <div class="intro">
+        <div class="intro__icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          </svg>
+        </div>
+        <h2 class="intro__title">Горы зовут</h2>
+        <p class="intro__text">Величественные вершины, чистый воздух и бескрайние горизонты. Идеальное место для перезагрузки.</p>
+        <a href="#about" class="intro__link">Узнать больше →</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="section-title">Почему выбирают NATUREX</h2>
+      <div class="about__features">
+
+        <div class="feature">
+          <div class="feature__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+          </div>
+          <h3 class="feature__title">Природа</h3>
+          <p class="feature__description">Мы выбираем только самые красивые и экологичные места.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+            </svg>
+          </div>
+          <h3 class="feature__title">Надежность</h3>
+          <p class="feature__description">Ваше путешествие в надежных руках с момента бронирования.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/>
+              <circle cx="12" cy="13" r="3"/>
+            </svg>
+          </div>
+          <h3 class="feature__title">Впечатления</h3>
+          <p class="feature__description">Незабываемые эмоции и яркие фотографии гарантированы.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>
+            </svg>
+          </div>
+          <h3 class="feature__title">Поддержка</h3>
+          <p class="feature__description">Мы всегда на связи и готовы помочь в любой ситуации.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <h2 class="section-title">Популярные направления</h2>
+      <div class="destinations__grid">
+        <div class="destination-card">
+          <img src="./images/hawaii-02.webp" alt="Гавайи" class="destination-card__image">
+          <h3 class="destination-card__title">Гавайи</h3>
+          <p class="destination-card__description">Песчаные пляжи, вулканы и тропические леса.</p>
+        </div>
+        <div class="destination-card">
+          <img src="./images/naibezpechnisha-kraina-svitu-islandiia-u-2026-rotsi-6f02.webp" alt="Исландия" class="destination-card__image">
+          <h3 class="destination-card__title">Исландия</h3>
+          <p class="destination-card__description">Гейзеры, ледники и северное сияние.</p>
+        </div>
+        <div class="destination-card">
+          <img src="./images/depositphotos_33644141-stock-photo-yokohama-japan.jpg" alt="Япония" class="destination-card__image">
+          <h3 class="destination-card__title">Япония</h3>
+          <p class="destination-card__description">Культура, природа и современные города.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="contacts__content">
+        <p class="contacts__eyebrow">Начните с простого шага</p>
+        <h2 class="contacts__title">Подберём маршрут под ваш темп</h2>
+        <p class="contacts__text">Расскажите, куда хочется отправиться, а мы предложим удобный формат поездки, сезон и примерный план.</p>
+
+        <ul class="contacts__list">
+          <li>
+            <span class="contacts__label">Telegram</span>
+            <a href="https://t.me/icdxxx" target="_blank" rel="noopener">@icdxxx</a>
+          </li>
+          <li>
+            <span class="contacts__label">Формат</span>
+            <span>Заполните форму, скопируйте заявку и отправьте её в Telegram</span>
+          </li>
+          <li>
+            <span class="contacts__label">Ответ</span>
+            <span>В Telegram после получения заявки</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" data-contact-form data-telegram-url="https://t.me/icdxxx">
+        <div class="contact-form__row">
+          <label class="contact-form__field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Ваше имя" required>
+          </label>
+
+          <label class="contact-form__field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+38 (___) ___-__-__" required>
+          </label>
+        </div>
+
+        <label class="contact-form__field">
+          <span>Направление</span>
+          <select name="destination" required>
+            <option value="">Выберите направление</option>
+            <option value="hawaii">Гавайи</option>
+            <option value="iceland">Исландия</option>
+            <option value="japan">Япония</option>
+            <option value="custom">Хочу подобрать другое</option>
+          </select>
+        </label>
+
+        <label class="contact-form__field">
+          <span>Комментарий</span>
+          <textarea name="message" rows="4" placeholder="Когда хотите поехать и что важно в путешествии?"></textarea>
+        </label>
+
+        <button class="btn btn--primary contact-form__button" type="submit">Подготовить заявку</button>
+
+        <div class="contact-form__result" data-form-result hidden>
+          <p class="contact-form__status" data-form-status aria-live="polite"></p>
+          <pre class="contact-form__summary" data-form-summary></pre>
+          <div class="contact-form__actions">
+            <button class="btn btn--secondary" type="button" data-copy-request>Скопировать текст</button>
+            <a class="btn btn--primary" href="https://t.me/icdxxx" target="_blank" rel="noopener" data-telegram-link>Открыть Telegram</a>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <p class="footer__text">© 2026 NATUREX. Все права защищены.</p>
+      <ul class="footer__social">
+        <li><a href="https://t.me/icdxxx" class="footer__social-link" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="https://github.com/enot333lol333-coder" class="footer__social-link" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#contacts" class="footer__social-link">Заявка</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
